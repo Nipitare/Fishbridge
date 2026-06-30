@@ -1,0 +1,40 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "A utility to communicate between Discord and Minecraft",
+        "name": "Fishbridge",
+        "uuid": "b441dbf7-fd46-4741-a6a0-f3b7bb77ab1b",
+        "version": [1, 0, 0],
+        "min_engine_version": [1,26,30]
+    },
+    "modules": [
+        {
+            "description": "Behavior Pack Module",
+            "type": "data",
+            "uuid": "fb4b902c-794a-49e9-9f05-dbe6f899eb5e",
+            "version": [1, 0, 0]
+        },
+        {
+            "description": "Gametest Module",
+            "type": "script",
+            "language": "javascript",
+            "entry": "scripts/main.js",
+            "uuid": "d4d2d891-2237-45b4-b239-ba1a489ed7d2",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "beta"
+        },
+        {
+            "module_name": "@minecraft/server-net",
+            "version": "beta"
+        },
+        {
+            "module_name": "@minecraft/server-gametest",
+            "version": "beta"
+        }
+    ]
+    }
